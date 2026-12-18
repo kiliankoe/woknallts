@@ -273,6 +273,27 @@
         "anzahl": 1,
         "ds_modified": "09.12.2026 09:47:55"
       }
+    },
+    {
+      "type": "Feature",
+      "id": 3171,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.710489679056876,
+          51.07175888834709
+        ]
+      },
+      "properties": {
+        "standort": "Ostra-Dome, Zur Messe 9a",
+        "jahr": 2027,
+        "abbrenn_datum": "01.01.2027 00:05:00",
+        "art": "Anzeige",
+        "kategorie": 3,
+        "anlass": "Silvesterveranstaltung",
+        "anzahl": 2,
+        "ds_modified": "17.12.2026 11:03:34"
+      }
     }
   ]
 }
