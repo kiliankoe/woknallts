@@ -228,7 +228,7 @@
         "art": "Anzeige",
         "kategorie": 3,
         "anlass": "Produktvorführung",
-        "anzahl": 1,
+        "anzahl": null,
         "ds_modified": "25.11.2026 11:17:04"
       }
     },
@@ -270,7 +270,7 @@
         "art": "Anzeige",
         "kategorie": 3,
         "anlass": "Silvesterveranstaltung",
-        "anzahl": 1,
+        "anzahl": null,
         "ds_modified": "09.12.2026 09:47:55"
       }
     },
@@ -291,7 +291,7 @@
         "art": "Anzeige",
         "kategorie": 3,
         "anlass": "Silvesterveranstaltung",
-        "anzahl": 2,
+        "anzahl": 1,
         "ds_modified": "17.12.2026 11:03:34"
       }
     }
